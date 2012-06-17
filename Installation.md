@@ -1,4 +1,4 @@
-# Instructions for Mac
+## Instructions for Mac
 
 In Mac, the correct display of unicode characters requires setting: 
 
