@@ -4,8 +4,8 @@ In your proposal, please elaborate one of Skeptik's [suggested ideas](http://www
 
 Candidates and their proposals will be evaluated according to the following criteria:
 
- 1. candidate's demonstrated knowledge of the basics of logic, automated deduction and proof theory.
- 2. candidate's ability to learn to program in [Scala](http://en.wikipedia.org/wiki/Scala_(programming_language).
+ 1. candidate's knowledge of the basics of logic, automated deduction and proof theory (especially propositional logic and resolution).
+ 2. candidate's ability (to learn) to program in [Scala](http://en.wikipedia.org/wiki/Scala_(programming_language).
  3. candidate's basic understanding of the [algorithms](http://en.wikipedia.org/wiki/Proof_compression) proposed to be implemented or improved.
  4. proposal's likelihood to be successfully implemented during the timeframe of GSoC.
  5. proposal's interest for Skeptik and for the field of [proof compression](http://en.wikipedia.org/wiki/Proof_compression).
@@ -15,3 +15,5 @@ The best way to demonstrate that you are the right candidate is by doing one or 
 * [fork Skeptik's repository](https://github.com/Paradoxika/Skeptik/fork_select), and make pull requests of any contributions you might have. We suggest you try to fix some of the current issues that we have especially labeled as [puzzles for GSoC](https://github.com/Paradoxika/Skeptik/issues?labels=puzzle+for+GSoC&milestone=&page=1&state=open). Contact us if you need assistance.   
 * send samples of code you have produced in the past (not necessarily in Scala), and explain why you think the techniques, algorithms or data structures you used in these samples are relevant for Skeptik.
 * demonstrate your knowledge of scala, logic, automated deduction, proof theory or proof compression by making contributions to relevant Wikipedia pages and telling us about them. A good starting point is this [stub on proof compression](http://en.wikipedia.org/wiki/Proof_compression). It lists several proof compression algorithms that still do not have wikipedia pages. Read the cited papers and create or improve wikipedia pages describing the algorithms relevant for your proposal.
+
+Good luck!
