@@ -4,8 +4,8 @@ In your proposal, please elaborate one of Skeptik's [suggested ideas](http://www
 
 Candidates and their proposals will be evaluated according to the following criteria:
 
- 1. candidate's knowledge of the basics of logic, automated deduction and proof theory (especially propositional logic and resolution).
- 2. candidate's ability (to learn) to program in [Scala](http://en.wikipedia.org/wiki/Scala_(programming_language).
+ 1. candidate's knowledge of the basics of logic, automated deduction and proof theory.
+ 2. candidate's ability (to learn) to program in [Scala](http://en.wikipedia.org/wiki/Scala_(programming_language)).
  3. candidate's basic understanding of the [algorithms](http://en.wikipedia.org/wiki/Proof_compression) proposed to be implemented or improved.
  4. proposal's likelihood to be successfully implemented during the timeframe of GSoC.
  5. proposal's interest for Skeptik and for the field of [proof compression](http://en.wikipedia.org/wiki/Proof_compression).
