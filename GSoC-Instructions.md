@@ -1,6 +1,6 @@
-If you are interested in applying for a [Google Summer of Code](http://www.google-melange.com/gsoc/homepage/google/gsoc2015) grant to work for Skeptik, please follow [Google's instructions](http://www.google-melange.com/gsoc/document/show/gsoc_program/google/gsoc2014/help_page#4._How_does_a_student_apply), choosing [Computer Science and Engineering at TU-Wien](http://www.iue.tuwien.ac.at/cse/index.php/gsoc.html) as your mentoring organization and writing your proposal according to [TU-Wien's template](http://www.iue.tuwien.ac.at/cse/index.php/gsoc/2014/how-to-apply.html).
+If you are interested in applying for a [Google Summer of Code](https://summerofcode.withgoogle.com) grant to work for Skeptik, please follow [Google's instructions](https://summerofcode.withgoogle.com/help/), choosing [ANU's AOSSIE](https://summerofcode.withgoogle.com/organizations/6074932874182656/) as your mentoring organization and writing your proposal according to [ANU's template](https://cecs.anu.edu.au/current-students/student-opportunities/google-summer-code-anu#acton-tabs-link--tabs-0-middle-5).
 
-In your proposal, please elaborate one of Skeptik's [suggested ideas](http://www.iue.tuwien.ac.at/cse/index.php/gsoc.html) or feel free to invent your own idea within Skeptik's scope. We highly encourage you to [contact us](http://www.iue.tuwien.ac.at/cse/index.php/gsoc.html) while you are preparing your application, but please also keep in mind that we have a limited capacity to answer students' questions.
+In your proposal, please elaborate one of Skeptik's [suggested ideas](https://cecs.anu.edu.au/research/student-research-projects/skeptik) or feel free to invent your own idea within Skeptik's scope. We highly encourage you to [contact us](https://groups.google.com/forum/#!forum/aossie-gsoc-2016) while you are preparing your application, but please also keep in mind that we have a limited capacity to answer students' questions.
 
 Candidates and their proposals will be evaluated according to the following criteria:
 
@@ -13,7 +13,7 @@ Candidates and their proposals will be evaluated according to the following crit
 The best way to demonstrate that you are the right candidate is by doing one or more of the following:
 
 * [fork Skeptik's repository](https://github.com/Paradoxika/Skeptik/fork_select), and make pull requests of any contributions you might have. We suggest you try to fix some of the current issues that we have especially labeled as [puzzles for GSoC](https://github.com/Paradoxika/Skeptik/issues?labels=puzzle+for+GSoC&milestone=&page=1&state=open). Contact us before you start.   
-* send samples of code you have produced in the past (not necessarily in Scala), and explain why you think the techniques, algorithms or data structures you used in these samples are relevant for Skeptik.
+* include in your application links to samples of code you have produced in the past (not necessarily in Scala), and explain why you think the techniques, algorithms or data structures you used in these samples are relevant for Skeptik.
 * demonstrate your knowledge of scala, logic, automated deduction, proof theory or proof compression by making contributions to relevant Wikipedia pages and telling us about them. A good starting point is this [stub on proof compression](http://en.wikipedia.org/wiki/Proof_compression). It lists several proof compression algorithms that still do not have wikipedia pages. Read the cited papers and create or improve wikipedia pages describing the algorithms relevant for your proposal.
 
 Good luck!
